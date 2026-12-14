@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
+import { faq } from "@/data/faq";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -66,18 +67,13 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://ecobagtn.tn",
-    languages: {
-      fr: "https://ecobagtn.tn",
-      ar: "https://ecobagtn.tn/?lang=ar",
-      en: "https://ecobagtn.tn/?lang=en",
-    },
+    canonical: "https://ecobagtn.tn/",
   },
   icons: {
     icon: "/logo.png",
     apple: "/apple-touch-icon.png",
   },
-  manifest: "/manifest.json",
+  manifest: "/site.webmanifest",
   openGraph: {
     title: "ECO BAG Tunisie | Sacs & Emballages Écologiques Certifiés",
     description:
@@ -138,7 +134,7 @@ const jsonLd = {
       foundingDate: "2020",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "3 Rue Karama Montfleury",
+        streetAddress: "3 Rue Karama, Montfleury",
         addressLocality: "Tunis",
         addressRegion: "Tunis",
         postalCode: "1004",
@@ -166,7 +162,7 @@ const jsonLd = {
       email: "ecobagtunisie@gmail.com",
       address: {
         "@type": "PostalAddress",
-        streetAddress: "3 Rue Karama Montfleury",
+        streetAddress: "3 Rue Karama, Montfleury",
         addressLocality: "Tunis",
         addressRegion: "Tunis",
         postalCode: "1004",
@@ -238,7 +234,7 @@ const jsonLd = {
         "Fabricant tunisien de sacs et emballages écologiques en tissu non-tissé personnalisés. Certifié Ministère de l'Environnement.",
       inLanguage: "fr",
       datePublished: "2024-01-01",
-      dateModified: "2025-03-31",
+      dateModified: "2026-12-14",
     },
     /* BreadcrumbList */
     {
@@ -303,48 +299,12 @@ const jsonLd = {
     /* FAQPage for rich snippets */
     {
       "@type": "FAQPage",
-      mainEntity: [
-        {
-          "@type": "Question",
-          name: "Quels types de sacs écologiques fabrique ECO BAG Tunisie ?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "ECO BAG Tunisie fabrique des sacs shopping, sacs pharmacie, sacs de livraison isothermes, housses de protection automobile, sacs agricoles pour pépinières et emballages premium cadeau. Tous nos produits sont en tissu non-tissé, réutilisables et personnalisables.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "ECO BAG est-il certifié par le Ministère de l'Environnement ?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Oui, ECO BAG Tunisie est certifié par le Ministère de l'Environnement tunisien. Nous avons été sélectionnés parmi les meilleures initiatives de promotion de l'économie circulaire dans le cadre du programme 'Littoral Sans Plastique' soutenu par la Banque Mondiale.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Quel est l'impact environnemental des sacs ECO BAG vs plastique ?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Chaque sac réutilisable ECO BAG remplace jusqu'à 500 sacs plastiques jetables. Nos sacs génèrent 80% moins d'émissions CO₂ que les sacs plastiques et consomment 70% moins d'énergie sur leur cycle de vie complet. Ils sont 100% biodégradables en fin de vie.",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Peut-on personnaliser les sacs avec notre logo ?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Oui, tous nos sacs sont entièrement personnalisables : choix des couleurs, impression de votre logo, dimensions sur mesure, et finitions adaptées à votre secteur d'activité (pharmacie, supermarché, restauration, événementiel).",
-          },
-        },
-        {
-          "@type": "Question",
-          name: "Comment contacter ECO BAG Tunisie pour un devis ?",
-          acceptedAnswer: {
-            "@type": "Answer",
-            text: "Vous pouvez nous contacter par téléphone au 00216 94 569 302, par email à ecobagtunisie@gmail.com, ou via le formulaire de contact sur notre site ecobagtn.tn. Notre adresse : 3 Rue Karama Montfleury, Tunis.",
-          },
-        },
-      ],
+      "@id": "https://ecobagtn.tn/#faq",
+      mainEntity: faq.map((f) => ({
+        "@type": "Question",
+        name: f.q,
+        acceptedAnswer: { "@type": "Answer", text: f.a },
+      })),
     },
   ],
 };

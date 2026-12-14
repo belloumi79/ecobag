@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Image from "next/image";
+import FaqSection from "./FaqSection";
 import { Leaf, ShoppingBag, MapPin, Phone, Mail, Check, Factory, Award, Globe, Recycle, ChevronDown, ArrowRight, Users, TrendingDown } from "lucide-react";
 
 const translations = {
@@ -277,7 +278,6 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-white" dir={lang === "ar" ? "rtl" : "ltr"}>
       <header className="fixed top-0 left-0 right-0 bg-white/95 backdrop-blur-sm shadow-sm z-50">
-        <meta name="google-site-verification" content="9t5TJ8Y-LjMErqZ9jhmmReCi3W_vSbthMJSd9poIfpQ" />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="flex items-center justify-between h-16">
             <div className="flex items-center gap-3">
@@ -375,6 +375,7 @@ export default function Home() {
         <Certificate t={t} />
         <ProductsSection t={t} lang={lang} />
         <WhyChooseUs t={t} />
+        <FaqSection />
         <Contact t={t} lang={lang} />
       </main>
 
