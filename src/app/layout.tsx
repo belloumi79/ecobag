@@ -110,6 +110,7 @@ export const metadata: Metadata = {
   category: "Emballage écologique",
   verification: {
     google: "9t5TJ8Y-LjMErqZ9jhmmReCi3W_vSbthMJSd9poIfpQ",
+    other: { "msvalidate.01": "CEB1B000BD63927F5D3CED1B7DF8019A" },
   },
 };
 
