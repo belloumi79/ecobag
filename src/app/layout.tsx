@@ -235,7 +235,7 @@ const jsonLd = {
         "Fabricant tunisien de sacs et emballages écologiques en tissu non-tissé personnalisés. Certifié Ministère de l'Environnement.",
       inLanguage: "fr",
       datePublished: "2024-01-01",
-      dateModified: "2026-12-14",
+      dateModified: "2026-12-20",
     },
     /* BreadcrumbList */
     {

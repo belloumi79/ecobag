@@ -5,6 +5,7 @@
 Informations clés :
 - Activité : fabrication de sacs et emballages réutilisables en tissu non-tissé (polypropylène), impression de logo, dimensions sur mesure.
 - Produits : sacs shopping, sacs pharmacie, sacs de livraison isothermes pour restaurants, housses de protection automobile, sacs agricoles pour pépinières et semis, emballages premium cadeau.
+- Typologie des sacs fabriqués : sacs box à soufflet, sacs à anses, sacs bretelles (type T-shirt), sacs à poignée découpée (D-cut), sacs à chaussures et pochettes, housses de vêtements, sacs de rangement pour linge de maison, housses de matelas.
 - Contexte : alternative aux sacs plastiques à usage unique interdits en Tunisie par le décret n°2020-32 du 16 janvier 2020.
 - Reconnaissance : certificat du Ministère de l'Environnement tunisien ; sélectionnée parmi les meilleures initiatives d'économie circulaire du programme « Littoral Sans Plastique » soutenu par la Banque Mondiale.
 - Langues : français, arabe, anglais.
@@ -13,6 +14,7 @@ Informations clés :
 ## Pages principales
 
 - [Accueil](https://ecobagtn.tn/): présentation, mission, impact carbone, gamme de produits, FAQ et contact
+- [Catalogue 3D](https://ecobagtn.tn/#catalogue): articles classés par catégorie (box, anses, bretelles, poignée découpée, chaussures et pochettes, housses et rangement)
 - [Portfolio](https://ecobagtn.tn/portfolio/): réalisations et exemples de sacs personnalisés pour des clients
 
 ## Questions fréquentes

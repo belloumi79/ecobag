@@ -3,6 +3,8 @@
 import { useState } from "react";
 import Image from "next/image";
 import FaqSection from "./FaqSection";
+import Catalogue3D from "./Catalogue3D";
+import { catalogueNav } from "../data/catalogue";
 import { Leaf, ShoppingBag, MapPin, Phone, Mail, Check, Factory, Award, Globe, Recycle, ChevronDown, ArrowRight, Users, TrendingDown } from "lucide-react";
 
 const translations = {
@@ -290,6 +292,7 @@ export default function Home() {
               <button onClick={() => scrollToSection('accueil')} className="text-gray-600 hover:text-green-600 transition font-medium">{t.nav.home}</button>
               <button onClick={() => scrollToSection('a-propos')} className="text-gray-600 hover:text-green-600 transition font-medium">{t.nav.about}</button>
               <button onClick={() => scrollToSection('produits')} className="text-gray-600 hover:text-green-600 transition font-medium">{t.nav.products}</button>
+              <button onClick={() => scrollToSection('catalogue')} className="text-gray-600 hover:text-green-600 transition font-medium">{catalogueNav[lang]}</button>
               <a href="/portfolio" className="text-gray-600 hover:text-green-600 transition font-medium">{t.nav.portfolio}</a>
               <button onClick={() => scrollToSection('empreinte')} className="text-gray-600 hover:text-green-600 transition font-medium">{t.nav.carbon}</button>
               <button onClick={() => scrollToSection('contact')} className="text-gray-600 hover:text-green-600 transition font-medium">{t.nav.contact}</button>
@@ -325,6 +328,7 @@ export default function Home() {
             <button onClick={() => scrollToSection('accueil')} className="block w-full text-left text-gray-600 hover:text-green-600 py-2">{t.nav.home}</button>
             <button onClick={() => scrollToSection('a-propos')} className="block w-full text-left text-gray-600 hover:text-green-600 py-2">{t.nav.about}</button>
             <button onClick={() => scrollToSection('produits')} className="block w-full text-left text-gray-600 hover:text-green-600 py-2">{t.nav.products}</button>
+            <button onClick={() => scrollToSection('catalogue')} className="block w-full text-left text-gray-600 hover:text-green-600 py-2">{catalogueNav[lang]}</button>
             <button onClick={() => scrollToSection('portfolio')} className="block w-full text-left text-gray-600 hover:text-green-600 py-2">{t.nav.portfolio}</button>
             <button onClick={() => scrollToSection('empreinte')} className="block w-full text-left text-gray-600 hover:text-green-600 py-2">{t.nav.carbon}</button>
             <button onClick={() => scrollToSection('contact')} className="block w-full text-left text-gray-600 hover:text-green-600 py-2">{t.nav.contact}</button>
@@ -358,7 +362,7 @@ export default function Home() {
                 </div>
               </div>
               <div className="relative">
-                <Image src="/products/1763.jpg" alt="ECO BAG Products" width={600} height={500} className="rounded-2xl shadow-2xl" />
+                <div className="flex justify-center"><video src="/videos/sac-box-jaune-360.mp4" poster="/videos/sac-box-jaune-360.jpg" autoPlay muted loop playsInline className="w-full max-w-[300px] aspect-[9/16] object-contain rounded-2xl shadow-2xl bg-white" aria-label="Sac non-tissé ECO BAG en rotation 360°" /></div>
                 <div className="absolute -bottom-4 -left-4 bg-white p-4 rounded-xl shadow-lg">
                   <div className="flex items-center gap-2">
                     <div className="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">-80%</div>
@@ -374,6 +378,7 @@ export default function Home() {
         <CarbonSection t={t} lang={lang} />
         <Certificate t={t} />
         <ProductsSection t={t} lang={lang} />
+        <Catalogue3D lang={lang} />
         <WhyChooseUs t={t} />
         <FaqSection />
         <Contact t={t} lang={lang} />
